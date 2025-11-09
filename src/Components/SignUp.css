@@ -1,0 +1,75 @@
+      body {
+        background-color: #f1f3f6;
+      }
+      .signup-container {
+        max-width: 900px;
+        margin: 50px auto;
+        background-color: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        display: flex;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+      .signup-left {
+        background-color: #2874f0;
+        color: #fff;
+        padding: 50px;
+        flex: 1;
+      }
+      .signup-left h2 {
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      .signup-left p {
+        font-size: 16px;
+      }
+      .signup-right {
+        flex: 1;
+        padding: 50px;
+      }
+     
+      .btn-continue {
+        background-color: #fb641b;
+        color: #fff;
+        font-weight: bold;
+      }
+      
+      .login-link {
+        display: block;
+        margin-top: 15px;
+        text-align: center;
+      }
+
+      .navbar-flipkart {
+        background-color: #2874f0;
+      }
+      .navbar-flipkart .navbar-brand {
+        font-weight: bold;
+        color: white;
+        font-size: 1.5rem;
+      }
+      .navbar-flipkart .navbar-brand span {
+        color: #ffe500;
+        font-weight: bold;
+      }
+      .navbar-flipkart .nav-link,
+      .navbar-flipkart .btn-login {
+        color: white;
+        margin-right: 1rem;
+      }
+      .navbar-flipkart .btn-login {
+        border: 1px solid white;
+        border-radius: 2px;
+      }
+      .secondary-nav {
+        background-color: #fff;
+        padding: 0.5rem 1rem;
+        font-weight: 500;
+      }
+      .secondary-nav .nav-link {
+        color: #000;
+        margin-right: 1rem;
+      }
+      .search-bar {
+        width: 400px;
+      }
